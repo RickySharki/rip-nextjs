@@ -8,5 +8,8 @@
     "build": "pnpm turbo run build",
     "lint": "pnpm turbo run lint",
     "test": "pnpm turbo run test"
+  },
+  "devDependencies": {
+    "turbo": "2.5.6"
   }
 }
