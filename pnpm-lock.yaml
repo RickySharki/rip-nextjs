@@ -139,6 +139,9 @@ importers:
 
   packages/lib:
     dependencies:
+      '@ai-sdk/openai':
+        specifier: 2.0.32
+        version: 2.0.32(zod@4.1.9)
       '@t3-oss/env-core':
         specifier: 0.13.8
         version: 0.13.8(typescript@5.9.2)(zod@4.1.9)

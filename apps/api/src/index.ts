@@ -3,6 +3,7 @@ import { cors } from "hono/cors";
 import { prettyJSON } from "hono/pretty-json";
 import { z } from "zod";
 import { zValidator } from "@hono/zod-validator";
+import { aiRouter } from "./routes/ai";
 
 const app = new Hono();
 
@@ -17,6 +18,8 @@ app.post("/ping", zValidator("json", pingSchema), (c) => {
   const { message } = c.req.valid("json");
   return c.json({ pong: message, at: new Date().toISOString() });
 });
+
+app.route("/ai", aiRouter);
 
 app.get("/health", (c) => c.json({ status: "ok", at: new Date().toISOString() }));
 

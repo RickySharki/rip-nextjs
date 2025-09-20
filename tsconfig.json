@@ -11,7 +11,12 @@
     "resolveJsonModule": true,
     "forceConsistentCasingInFileNames": true,
     "skipLibCheck": true,
-    "types": []
+    "types": [],
+    "baseUrl": "./",
+    "paths": {
+      "@rip/lib": ["packages/lib/src/index.ts"],
+      "@rip/lib/*": ["packages/lib/src/*"]
+    }
   },
   "files": [],
   "references": []
